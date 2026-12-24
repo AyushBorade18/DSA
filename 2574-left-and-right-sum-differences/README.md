@@ -1,0 +1,1 @@
+<h2><a href="https://leetcode.com/problems/left-and-right-sum-differences">Left and Right Sum Differences</a></h2> <img src='https://img.shields.io/badge/Difficulty-Easy-brightgreen' alt='Difficulty: Easy' /><hr><p>For each index, find the absolute difference between the sums strictly to its left and right.</p>

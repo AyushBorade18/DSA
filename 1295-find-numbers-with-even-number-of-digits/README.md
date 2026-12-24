@@ -1,0 +1,1 @@
+<h2><a href="https://leetcode.com/problems/find-numbers-with-even-number-of-digits">Find Numbers with Even Number of Digits</a></h2> <img src='https://img.shields.io/badge/Difficulty-Easy-brightgreen' alt='Difficulty: Easy' /><hr><p>Count the array elements whose decimal representation has an even number of digits.</p>

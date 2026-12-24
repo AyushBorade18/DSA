@@ -1,0 +1,1 @@
+<h2><a href="https://leetcode.com/problems/count-partitions-with-even-sum-difference">Count Partitions with Even Sum Difference</a></h2> <img src='https://img.shields.io/badge/Difficulty-Easy-brightgreen' alt='Difficulty: Easy' /><hr><p>Count splits into two nonempty contiguous parts whose sums differ by an even number.</p>

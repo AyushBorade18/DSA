@@ -1,0 +1,1 @@
+<h2><a href="https://leetcode.com/problems/harshad-number">Harshad Number</a></h2> <img src='https://img.shields.io/badge/Difficulty-Easy-brightgreen' alt='Difficulty: Easy' /><hr><p>Return the digit sum of x if it divides x evenly. Otherwise return -1.</p>

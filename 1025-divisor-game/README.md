@@ -1,0 +1,1 @@
+<h2><a href="https://leetcode.com/problems/divisor-game">Divisor Game</a></h2> <img src='https://img.shields.io/badge/Difficulty-Easy-brightgreen' alt='Difficulty: Easy' /><hr><p>Players alternate subtracting a proper positive divisor from n. Determine whether the first player can force a win.</p>

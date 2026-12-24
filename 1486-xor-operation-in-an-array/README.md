@@ -1,0 +1,1 @@
+<h2><a href="https://leetcode.com/problems/xor-operation-in-an-array">XOR Operation in an Array</a></h2> <img src='https://img.shields.io/badge/Difficulty-Easy-brightgreen' alt='Difficulty: Easy' /><hr><p>Compute the XOR of n terms starting at start and increasing by two each time.</p>

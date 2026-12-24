@@ -1,0 +1,1 @@
+<h2><a href="https://leetcode.com/problems/find-greatest-common-divisor-of-array">Find Greatest Common Divisor of Array</a></h2> <img src='https://img.shields.io/badge/Difficulty-Easy-brightgreen' alt='Difficulty: Easy' /><hr><p>Find the greatest common divisor of the smallest and largest array elements.</p>

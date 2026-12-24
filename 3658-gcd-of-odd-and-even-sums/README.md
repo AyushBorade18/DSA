@@ -1,0 +1,1 @@
+<h2><a href="https://leetcode.com/problems/gcd-of-odd-and-even-sums">GCD of Odd and Even Sums</a></h2> <img src='https://img.shields.io/badge/Difficulty-Easy-brightgreen' alt='Difficulty: Easy' /><hr><p>Find the GCD of the sum of the first n positive odd numbers and the sum of the first n positive even numbers.</p>

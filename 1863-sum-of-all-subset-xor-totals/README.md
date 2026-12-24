@@ -1,0 +1,1 @@
+<h2><a href="https://leetcode.com/problems/sum-of-all-subset-xor-totals">Sum of All Subset XOR Totals</a></h2> <img src='https://img.shields.io/badge/Difficulty-Easy-brightgreen' alt='Difficulty: Easy' /><hr><p>Sum the XOR values of all subsets, counting different index selections separately.</p>

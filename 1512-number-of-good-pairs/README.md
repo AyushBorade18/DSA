@@ -1,0 +1,1 @@
+<h2><a href="https://leetcode.com/problems/number-of-good-pairs">Number of Good Pairs</a></h2> <img src='https://img.shields.io/badge/Difficulty-Easy-brightgreen' alt='Difficulty: Easy' /><hr><p>Count index pairs i &lt; j where both elements have the same value.</p>
